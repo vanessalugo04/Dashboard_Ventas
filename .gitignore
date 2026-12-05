@@ -1,0 +1,17 @@
+# Archivos de datos
+*.csv
+*.CSV
+
+# Entorno virtual de Python
+.venv/
+venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Credenciales
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
